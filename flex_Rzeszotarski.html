@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona z Flexbox</title>
+    <style>
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        nav {
+            width: 200px;
+            background-color: #f4f4f4;
+            padding: 20px;
+            flex-shrink: 0;
+        }
+
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            padding: 8px;
+            background-color: #ddd;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Strona z Flexbox</h1>
+    </header>
+    
+    <div class="container">
+        <nav>
+            <ul>
+                <li>Menu 1</li>
+                <li>Menu 2</li>
+                <li>Menu 3</li>
+            </ul>
+        </nav>
+
+        <div class="content">
+            <h2>Dlaczego Flexbox jest lepszy?</h2>
+            <p>Flexbox to nowoczesny sposób na układ strony. Zamiast męczyć się z float, dajemy display: flex na rodzica i wszystko samo ustawia się w rzędzie.</p>
+            
+            <p>W tym projekcie użyłem flex: 1 dla treści głównej. Dzięki temu ta kolumna automatycznie wypełnia resztę ekranu, a my nie musimy ręcznie liczyć marginesów ani używać clear: both dla stopki.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Stopka &copy; 6967 - Zadanie: Flexbox</p>
+    </footer>
+</body>
+</html>
